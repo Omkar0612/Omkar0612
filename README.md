@@ -2,8 +2,12 @@
 
 IT manager in the UAE. I build small tools for the business systems I run: ERP, invoicing and automation. Sometimes for phones too.
 
+**[undeno](https://github.com/Omkar0612/undeno)** runs a Deno project on Node.js without rewriting it. The Deno team ends its work on Deno around October 2027.
+
+**[unbacked](https://github.com/Omkar0612/unbacked)** shows which Docker data on a server is missing from its latest backup.
+
 **[sideload-check](https://github.com/Omkar0612/sideload-check)** finds the apps on your Android phone that Google's developer verification could stop from updating. The worldwide rollout starts in January 2027.
 
 **[uae-einvoice-check](https://github.com/Omkar0612/uae-einvoice-check)** checks UAE e-invoices against the published Peppol rules before you send them.
 
-Found a wrong result? Open an issue on [sideload-check](https://github.com/Omkar0612/sideload-check/issues) or [uae-einvoice-check](https://github.com/Omkar0612/uae-einvoice-check/issues).
+Contributions from people and AI agents are welcome.
